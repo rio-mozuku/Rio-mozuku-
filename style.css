@@ -587,3 +587,24 @@ footer {
         font-size: 16px;
     }
 }
+
+/* HEADER LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 260px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* MOBILE */
+@media screen and (max-width: 768px) {
+    .logo img {
+        width: 190px;
+    }
+}
