@@ -210,32 +210,51 @@ body {
    ABOUT PAGE
 ========================= */
 
-
 .about-content {
-    width: 100%;
-    max-width: 1600px;
+    width: 90%;
+    max-width: 1500px;
     margin: 0 auto;
-    padding: 80px 5%;
+    padding: 80px 0;
     border-bottom: 1px solid #e5e5e0;
     box-sizing: border-box;
 }
 
 .about-heading {
-    margin-bottom: 35px;
+    margin-bottom: 45px;
 }
 
 .about-heading h2 {
-    font-size: 30px;
+    font-size: 36px;
     margin-top: 10px;
 }
 
 .about-text {
+    width: 100%;
+    max-width: 1250px;
+    font-size: 22px;
     line-height: 2.2;
     color: #555;
 }
 
 .about-text p {
-    margin-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+/* ABOUT MOBILE */
+@media screen and (max-width: 768px) {
+    .about-content {
+        width: 90%;
+        padding: 60px 0;
+    }
+
+    .about-heading h2 {
+        font-size: 26px;
+    }
+
+    .about-text {
+        font-size: 16px;
+        line-height: 2;
+    }
 }
 
 
@@ -244,9 +263,11 @@ body {
 ========================= */
 
 .article-detail {
+    width: 90%;
     max-width: 900px;
     margin: 0 auto;
-    padding: 80px 8%;
+    padding: 80px 0;
+    box-sizing: border-box;
 }
 
 .article-header {
@@ -295,6 +316,23 @@ body {
     text-decoration: none;
     font-size: 13px;
     letter-spacing: 1px;
+}
+
+
+/* ARTICLE MOBILE */
+@media screen and (max-width: 768px) {
+    .article-detail {
+        width: 90%;
+        padding: 60px 0;
+    }
+
+    .article-header h1 {
+        font-size: 28px;
+    }
+
+    .article-body h2 {
+        font-size: 21px;
+    }
 }
 
 
