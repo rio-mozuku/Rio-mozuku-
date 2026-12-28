@@ -17,6 +17,7 @@ body {
 }
 
 
+
 /* =========================
    HEADER
 ========================= */
@@ -25,20 +26,29 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
+    padding: 20px 8%;
     border-bottom: 1px solid #eee;
 }
 
+/* LOGO IMAGE */
 .logo {
-    color: #222;
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    font-size: 22px;
-    font-weight: bold;
-    letter-spacing: 2px;
 }
 
+.logo img {
+    width: 260px;
+    height: auto;
+    max-height: 55px;
+    object-fit: contain;
+    display: block;
+}
+
+/* NAVIGATION */
 .navigation {
     display: flex;
+    align-items: center;
     gap: 30px;
 }
 
@@ -54,6 +64,29 @@ body {
     color: #999;
 }
 
+/* MOBILE */
+@media screen and (max-width: 768px) {
+
+    .header {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 190px;
+        max-height: 45px;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
 
 /* =========================
    HOME PAGE
@@ -585,26 +618,5 @@ footer {
 
     .about-text {
         font-size: 16px;
-    }
-}
-
-/* HEADER LOGO */
-.logo {
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-}
-
-.logo img {
-    width: 260px;
-    height: auto;
-    display: block;
-    object-fit: contain;
-}
-
-/* MOBILE */
-@media screen and (max-width: 768px) {
-    .logo img {
-        width: 190px;
     }
 }
