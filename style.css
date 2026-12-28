@@ -632,3 +632,49 @@ footer {
         font-size: 16px;
     }
 }
+
+/* =========================
+   FINAL MOBILE HEADER FIX
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+        padding: 15px 10px;
+        width: 100%;
+    }
+
+    .logo {
+        flex: 0 1 105px;
+        min-width: 0;
+    }
+
+    .logo img {
+        width: 105px !important;
+        max-width: 100%;
+        height: auto;
+        max-height: 45px;
+    }
+
+    .navigation {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        flex: 0 0 auto;
+        gap: 9px;
+        align-items: center;
+    }
+
+    .navigation a {
+        font-size: 9px;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+    }
+
+}
