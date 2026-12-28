@@ -556,3 +556,14 @@ footer {
         gap: 25px;
     }
 }
+
+
+@media screen and (max-width: 768px) {
+    .about-content {
+        padding: 60px 6%;
+    }
+
+    .about-text {
+        font-size: 16px;
+    }
+}
